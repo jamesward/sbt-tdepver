@@ -20,7 +20,7 @@ versionScheme := Some("semver-spec")
 javacOptions ++= Seq("-source", "17", "-target", "17")
 scalacOptions ++= Seq("-release", "17", "-deprecation", "-feature", "-Werror")
 
-libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test
+libraryDependencies += "org.scalameta" %% "munit" % "1.3.7" % Test
 
 scriptedLaunchOpts += s"-Dplugin.version=${version.value}"
 scriptedBufferLog := false
@@ -28,4 +28,4 @@ scriptedBufferLog := false
 // SkillsJars: extract agent Skills with `./sbta extractSkillsJars`
 skillsJarsOutputDir := Some(file(".kiro/skills"))
 
-libraryDependencies += "com.jamesward" % "skills" % "0.0.33" % Skills
+libraryDependencies += "com.jamesward" % "skills" % "0.0.34" % Skills
